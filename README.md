@@ -16,7 +16,7 @@ Sou estudante de Engenharia de Software na Jala University, com bolsa integral. 
   <img src="assets/uno.svg" width="32%" alt="UNO multiplayer, 581 testes">
   <img src="assets/qatu.svg" width="32%" alt="Qatu MOC, marketplace de criações LEGO">
   <br>
-  <img src="assets/apis.svg" width="32%" alt="Users API e CIS API, duas APIs em Java e C# integradas por JWT, 152 testes">
+  <img src="assets/apis.svg" width="32%" alt="Users API e CIS API, duas APIs em Java e C# integradas por JWT, 164 testes">
   <img src="assets/legion.svg" width="32%" alt="March of the Legion, simulador de estratégia em Java">
 </p>
 
