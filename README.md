@@ -14,16 +14,18 @@ Sou estudante de Engenharia de Software na Jala University, com bolsa integral. 
 <p align="center">
   <a href="https://jogodavelha-grupo5.chilecentral.cloudapp.azure.com"><img src="assets/velha.svg" width="32%" alt="Jogo da Velha Multiplayer, no ar"></a>
   <img src="assets/uno.svg" width="32%" alt="UNO multiplayer, 581 testes">
-  <br>
   <img src="assets/qatu.svg" width="32%" alt="Qatu MOC, marketplace de criações LEGO">
+  <br>
+  <img src="assets/apis.svg" width="32%" alt="Users API e CIS API, duas APIs em Java e C# integradas por JWT, 152 testes">
   <img src="assets/legion.svg" width="32%" alt="March of the Legion, simulador de estratégia em Java">
 </p>
 
-Os quatro foram feitos em equipe na Jala University.
+Os cinco foram feitos em equipe na Jala University.
 
 - **Jogo da Velha:** cuidei do back-end em tempo real, com as regras do jogo, o event bus e o WebSocket. [Jogue agora](https://jogodavelha-grupo5.chilecentral.cloudapp.azure.com).
 - **UNO:** participei do desenvolvimento do jogo, que tem salas, convites e turnos sincronizados por Socket.IO.
 - **Qatu MOC:** fiz telas de login, perfil, pedidos e administração, e trabalhei no pipeline de CI.
+- **Users + CIS API:** fiz a publicação de ideias e a votação na API em C#, com MySQL e MongoDB, e a consulta de usuários na API em Java.
 - **March of the Legion:** implementei o bubble sort com seus testes, criei a primeira versão do campo de batalha e gerei o Javadoc. O jogo organiza tropas com quatro algoritmos de ordenação.
 
 > 🔒 **O código é privado** por ser material acadêmico. Se você é recrutador e quer conhecer melhor algum projeto, [fale comigo no LinkedIn](https://www.linkedin.com/in/williamcomm).
